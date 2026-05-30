@@ -1,0 +1,350 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Tenor+Sans&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.19/bundled/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script> tailwind.config = { theme: { extend: { colors: { primary: "#000000", secondary: "#ffffff", accent: "#1a1a1a", muted: "#737373", surface: "#fafafa", }, fontFamily: { sans: ["Futura", "Helvetica Neue", "Arial", "sans-serif"], serif: ["Playfair Display", "serif"], display: ["Tenor Sans", "sans-serif"], accent: ["Cormorant Garamond", "serif"], }, letterSpacing: { luxury: "0.2em", tighter: "-0.05em", }, animation: { 'fade-in': 'fadeIn 1.2s ease-out forwards', 'slide-up': 'slideUp 0.8s ease-out forwards', }, keyframes: { fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' }, }, slideUp: { '0%': { transform: 'translateY(20px)', opacity: '0' }, '100%': { transform: 'translateY(0)', opacity: '1' }, } } } } } </script>
+
+<body class="bg-white">
+ 
+    <main id="main-content" class="mt-[14%] lg:mt-28">
+      <!-- HERO SECTION START HERE -->
+      <a style="display:block;width:100%;text-decoration:none;">
+        <div class="h-[75vh] md:h-[85vh]"
+          style="position:relative;width:100%;background-color:#000;overflow:hidden;display:flex;align-items:center;">
+          <img src="/static/hiking/hero/hero.png" alt="Camera Accessories" class="hidden md:block"
+            style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:1;" />
+          <img src="/static/hiking/hero/mob.png" alt="Camera Accessories Mobile" class="block md:hidden"
+            style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:1;" />
+          <div style="position:absolute;inset:0;background:rgba(0,0,0,0.05);pointer-events:none;"></div>
+        </div>
+      </a>
+    </main>
+
+    <!--HERO BOTTOM MARQUEE SECTION START HERE -->
+    <div id="qp-announcement-bar"
+      class=" group w-full bg-black text-white text-[9px] sm:text-[10px] border-t-2 border-b-2 border-white overflow-hidden flex items-center"
+      style="z-index: 999999; border-style: solid; border-radius: 0;">
+
+      <div class="flex items-center w-max py-2.5 uppercase font-extrabold tracking-[0.3em] cursor-default 
+              animate-[scroll_25s_linear_infinite] 
+              group-hover:[animation-play-state:paused]">
+
+        <div class="flex items-center shrink-0">
+          <span class="mx-6 md:mx-8 flex items-center gap-2 whitespace-nowrap">
+            <span class="text-sm">🔥</span> Premium Windproof Lighters
+          </span>
+          <div class="w-1.5 h-1.5 bg-[#2563eb]"></div>
+
+          <span class="mx-6 md:mx-8 flex items-center gap-2 whitespace-nowrap">
+            <span class="text-sm">⚡</span> High-Performance Jet Flame
+          </span>
+          <div class="w-1.5 h-1.5 bg-[#2563eb]"></div>
+
+          <span class="mx-6 md:mx-8 flex items-center gap-2 whitespace-nowrap">
+            <span class="text-sm">✨</span> Luxury Refillable Collection
+          </span>
+          <div class="w-1.5 h-1.5 bg-[#2563eb]"></div>
+
+          <span class="mx-6 md:mx-8 flex items-center gap-2 whitespace-nowrap">
+            <span class="text-sm">💎</span> Exclusive SmokeKing Designs
+          </span>
+          <div class="w-1.5 h-1.5 bg-[#2563eb]"></div>
+
+          <span class="mx-6 md:mx-8 flex items-center gap-2 whitespace-nowrap">
+            <span class="text-[#d4af37] text-sm">★</span> The Ultimate Collector's Choice
+          </span>
+          <div class="w-1.5 h-1.5 bg-[#2563eb] ml-6 md:ml-8"></div>
+        </div>
+
+        <div class="flex items-center shrink-0">
+          <span class="mx-6 md:mx-8 flex items-center gap-2 whitespace-nowrap">
+            <span class="text-sm">🔥</span> Premium Windproof Lighters
+          </span>
+          <div class="w-1.5 h-1.5 bg-[#2563eb]"></div>
+          SECTION
+          <span class="mx-6 md:mx-8 flex items-center gap-2 whitespace-nowrap">
+            <span class="text-sm">⚡</span> High-Performance Jet Flame
+          </span>
+          <div class="w-1.5 h-1.5 bg-[#2563eb]"></div>
+
+          <span class="mx-6 md:mx-8 flex items-center gap-2 whitespace-nowrap">
+            <span class="text-sm">✨</span> Luxury Refillable Collection
+          </span>
+          <div class="w-1.5 h-1.5 bg-[#2563eb]"></div>
+
+          <span class="mx-6 md:mx-8 flex items-center gap-2 whitespace-nowrap">
+            <span class="text-sm">💎</span> Exclusive SmokeKing Designs
+          </span>
+          <div class="w-1.5 h-1.5 bg-[#2563eb]"></div>
+
+          <span class="mx-6 md:mx-8 flex items-center gap-2 whitespace-nowrap">
+            <span class="text-[#d4af37] text-sm">★</span> The Ultimate Collector's Choice
+          </span>
+          <div class="w-1.5 h-1.5 bg-[#2563eb] ml-6 md:ml-8"></div>
+        </div>
+
+      </div>
+    </div>
+    <!-- POCKET HIKING SAW SECTION -->
+    <section class="w-full bg-white border-y border-black/10 overflow-hidden lg:h-[80vh]"
+      style="background-color: #ffffff;">
+
+      <div class="w-full flex flex-col lg:flex-row h-full">
+
+        <!-- IMAGE PART -->
+        <div class="w-full lg:w-1/2 relative bg-[#F5F5F5] h-[400px] lg:h-full shrink-0"
+          style="background-color: #F5F5F5;">
+          <img src="/static/hiking/section/2.png" alt="Pocket Hiking Saw" class="w-full h-full object-cover">
+
+          <div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur-md border border-black px-5 py-5 max-w-[260px]"
+            style="background-color: rgba(255,255,255,0.9); border: 1px solid #000000;">
+            <span class="text-black uppercase tracking-[3px] text-[9px] font-semibold" style="color: #000000;">
+              Outdoor Survival
+            </span>
+            <h3 class="text-black text-lg font-black mt-2 uppercase leading-snug">
+              Pocket-Sized <br>
+              Reliability.
+            </h3>
+          </div>
+        </div>
+
+        <!-- CONTENT PART: 2xl behaves exactly like xl, no overflow, maintained split -->
+        <div
+          class="w-full lg:w-1/2 p-8 lg:p-20 xl:p-10 2xl:p-20 flex flex-col justify-center lg:overflow-y-auto xl:overflow-y-visible 2xl:overflow-y-visible">
+
+          <div class="max-w-2xl 2xl:max-w-3xl mx-auto lg:mx-0 w-full">
+            <span
+              class="inline-block w-fit border border-black/20 bg-gray-50 px-5 py-2 text-black text-[11px] tracking-[4px] uppercase font-semibold"
+              style="border: 1px solid rgba(0, 0, 0, 0.2); background-color: #F9FAFB; color: #000000;">
+              Hiking & Wilderness Essential
+            </span>
+            <h2 class="mt-6 text-4xl lg:text-6xl 2xl:text-7xl font-black uppercase text-black leading-[0.95]">
+              Professional <br>
+              Hiking <span style="color: #000000;">Saw</span>
+            </h2>
+
+            <p class="mt-8 text-[#525252] text-base lg:text-lg leading-relaxed">
+              Designed for the modern adventurer, this ultra-compact survival saw is engineered to withstand extreme
+              conditions. Whether you are clearing a campsite, preparing firewood in an emergency, or navigating dense
+              brush, our saw delivers professional-grade cutting performance in a palm-sized footprint.
+            </p>
+
+            <!-- BENEFIT BOX -->
+            <!-- Mobile: 1 row, 2 cols (forced), Tablet+: Stays same -->
+            <div class="mt-10 border border-black/10 bg-[#FAFAFA] p-6 lg:p-8 xl:p-6 2xl:p-8"
+              style="border: 1px solid rgba(0, 0, 0, 0.1); background-color: #FAFAFA;">
+              <h3 class="text-lg font-black text-black uppercase">Why Choose Our Saw</h3>
+
+              <!-- Modified: grid-cols-2 for mobile, gap-x-2 for tighter mobile fit, md:grid-cols-2 preserves desktop -->
+              <div class="mt-6 grid grid-cols-2 md:grid-cols-2 gap-x-2 gap-y-6">
+
+                <div
+                  class="flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-2 sm:gap-4">
+                  <div
+                    class="w-7 h-7 border border-black flex items-center justify-center text-black text-[10px] shrink-0 mt-0.5"
+                    style="border: 1px solid #000000; color: #000000;">✓</div>
+                  <div>
+                    <h4 class="text-black font-semibold uppercase text-[10px] sm:text-xs">Ultra-Compact</h4>
+                    <p class="text-[#525252] text-[10px] mt-0.5">Fits any pocket.</p>
+                  </div>
+                </div>
+
+                <div
+                  class="flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-2 sm:gap-4">
+                  <div
+                    class="w-7 h-7 border border-black flex items-center justify-center text-black text-[10px] shrink-0 mt-0.5"
+                    style="border: 1px solid #000000; color: #000000;">✓</div>
+                  <div>
+                    <h4 class="text-black font-semibold uppercase text-[10px] sm:text-xs">Carbon Steel</h4>
+                    <p class="text-[#525252] text-[10px] mt-0.5">Durable wire.</p>
+                  </div>
+                </div>
+
+                <div
+                  class="flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-2 sm:gap-4">
+                  <div
+                    class="w-7 h-7 border border-black flex items-center justify-center text-black text-[10px] shrink-0 mt-0.5"
+                    style="border: 1px solid #000000; color: #000000;">✓</div>
+                  <div>
+                    <h4 class="text-black font-semibold uppercase text-[10px] sm:text-xs">360° Cutting</h4>
+                    <p class="text-[#525252] text-[10px] mt-0.5">Any angle.</p>
+                  </div>
+                </div>
+
+                <div
+                  class="flex flex-col items-center text-center sm:flex-row sm:items-start sm:text-left gap-2 sm:gap-4">
+                  <div
+                    class="w-7 h-7 border border-black flex items-center justify-center text-black text-[10px] shrink-0 mt-0.5"
+                    style="border: 1px solid #000000; color: #000000;">✓</div>
+                  <div>
+                    <h4 class="text-black font-semibold uppercase text-[10px] sm:text-xs">Ergonomic</h4>
+                    <p class="text-[#525252] text-[10px] mt-0.5">Easy loops.</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECOND SECTION: BUILT FOR THE WILD -->
+    <section class="w-full bg-white overflow-hidden mb-2" style="background-color: #ffffff;">
+      <div class="border-b border-gray-200 bg-white py-4 md:py-8 px-8 text-center">
+        <h2 class="text-black text-3xl md:text-6xl font-black uppercase tracking-tighter">
+          Built For The Wild
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-1 bg-white">
+        <!-- Image Slider -->
+        <div class="relative w-full h-[400px] lg:h-[650px] overflow-hidden bg-black">
+          <img src="/static/hiking/left1.jpg" alt=""
+            class="absolute inset-0 w-full h-full object-cover opacity-0 animate-[fade1_12s_infinite]">
+          <img src="/static/hiking/left2.jpg" alt=""
+            class="absolute inset-0 w-full h-full object-cover opacity-0 animate-[fade2_12s_infinite]">
+          <img src="/static/hiking/left3.jpg" alt=""
+            class="absolute inset-0 w-full h-full object-cover opacity-0 animate-[fade3_12s_infinite]">
+          <img src="/static/hiking/left1.jpg" alt=""
+            class="absolute inset-0 w-full h-full object-cover opacity-0 animate-[fade4_12s_infinite]">
+        </div>
+        <!-- Video Section -->
+        <div class="relative w-full h-[400px] lg:h-[650px] overflow-hidden bg-black">
+          <video autoplay muted loop playsinline class="absolute inset-0 w-full h-full object-cover">
+            <source src="vid/ts.mp4" type="video/mp4">
+          </video>
+          <div class="absolute inset-0 bg-black/20"></div>
+          <div class="relative z-10 flex items-end justify-center lg:justify-end h-full p-10">
+            <a href="#"
+              class="w-full max-w-sm text-center bg-white text-black py-5 font-black uppercase border border-white hover:bg-transparent hover:text-white transition-all duration-500">
+              Shop Collection
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- HIKING SAW USE CASE SECTION -->
+    <section class="w-full bg-white border-y border-black/10 overflow-hidden"
+      style="background-color: #ffffff; height: auto; lg:height: 80vh;">
+      <!-- Added h-auto to base, lg:h-[80vh] to handle desktop constraint -->
+      <div class="w-full flex flex-col lg:flex-row lg:h-[80vh]">
+
+        <!-- RIGHT IMAGE - NO MARGIN -->
+        <div class="w-full lg:w-1/2 relative bg-[#F5F5F5] h-[400px] lg:h-full" style="background-color: #F5F5F5;">
+          <img src="section/3.png" alt="Pocket Saw Outdoor Use" class="w-full h-full object-cover">
+          <!-- FLOATING CARD -->
+          <div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur-md border border-black px-5 py-3"
+            style="background-color: rgba(255,255,255,0.9); border: 1px solid #000000;">
+            <span class="text-black uppercase tracking-[3px] text-[10px] font-bold" style="color: #000000;">
+              Key Chain Saw
+            </span>
+          </div>
+        </div>
+
+        <!-- LEFT CONTENT - FIXED HEIGHT ON DESKTOP, NATURAL ON MOBILE -->
+        <div class="w-full lg:w-1/2 p-8 md:p-12 lg:p-8 2xl:p-24 flex flex-col justify-center lg:h-full">
+
+          <span
+            class="inline-block w-fit border border-black/20 bg-gray-50 px-5 py-2 text-black text-[11px] tracking-[4px] uppercase font-semibold"
+            style="border: 1px solid rgba(0, 0, 0, 0.2); background-color: #F9FAFB; color: #000000;">
+            Outdoor Emergency
+          </span>
+
+          <h2 class="mt-8 text-4xl lg:text-6xl 2xl:text-7xl font-black uppercase text-black leading-[0.95]">
+            Build Fire <br>
+            In <span style="color: #000000;">Emergency</span>
+          </h2>
+
+          <p class="mt-10 text-[#525252] text-lg lg:text-xl leading-relaxed max-w-2xl">
+            During camping, trekking, or survival situations, our precision-engineered tools allow you to quickly
+            process dry branches and small logs for efficient campfire preparation. Designed for maximum torque and
+            minimal effort.
+          </p>
+
+          <!-- INFO BOX -->
+          <div class="mt-14 border border-black/10 bg-[#FAFAFA] p-8 lg:p-10"
+            style="border: 1px solid rgba(0, 0, 0, 0.1); background-color: #FAFAFA;">
+            <h3 class="text-xl lg:text-2xl font-black text-black uppercase">Why It Matters</h3>
+
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-8">
+              <div class="flex items-start gap-5">
+                <div
+                  class="w-10 h-10 border border-black flex items-center justify-center text-black text-[14px] shrink-0 mt-1"
+                  style="border: 1px solid #000000; color: #000000;">✓</div>
+                <div>
+                  <h4 class="text-black font-semibold uppercase text-sm lg:text-md">Lightweight Carry</h4>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-5">
+                <div
+                  class="w-10 h-10 border border-black flex items-center justify-center text-black text-[14px] shrink-0 mt-1"
+                  style="border: 1px solid #000000; color: #000000;">✓</div>
+                <div>
+                  <h4 class="text-black font-semibold uppercase text-sm lg:text-md">Fast Cutting</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW TO USE SECTION HTML START  -->
+    <section class="w-full bg-white overflow-hidden">
+      <div class="border-b border-gray-200 bg-white py-4 md:py-8 px-8 text-center">
+        <h2 class="text-black text-3xl md:text-6xl font-black uppercase tracking-tighter">
+          How to use
+        </h2>
+      </div>
+
+      <div class="swiper mySwiper w-full relative">
+        <div class="swiper-wrapper md:grid md:grid-cols-3 md:gap-1">
+
+          <div class="swiper-slide group relative h-[500px] md:h-[600px] overflow-hidden">
+            <img src="howitwork/how1.png" alt="MT15 Step 1"
+              class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-105">
+            <div class="absolute inset-0 bg-black/30"></div>
+            <div class="absolute top-6 left-6 md:top-10 md:left-10">
+              <span class="text-white/20 text-6xl md:text-8xl font-black">01</span>
+            </div>
+          </div>
+
+          <div class="swiper-slide group relative h-[500px] md:h-[600px] overflow-hidden">
+            <img src="howitwork/how2.png" alt="MT15 Step 2"
+              class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-105">
+            <div class="absolute inset-0 bg-black/30"></div>
+            <div class="absolute top-6 left-6 md:top-10 md:left-10">
+              <span class="text-white/20 text-6xl md:text-8xl font-black">02</span>
+            </div>
+          </div>
+
+          <div class="swiper-slide group relative h-[500px] md:h-[600px] overflow-hidden">
+            <img src="howitwork/how3.png" alt="MT15 Step 3"
+              class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-105">
+            <div class="absolute inset-0 bg-black/30"></div>
+            <div class="absolute top-6 left-6 md:top-10 md:left-10">
+              <span class="text-white/20 text-6xl md:text-8xl font-black">03</span>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="swiper-button-next !w-[30px] !h-[30px] md:!w-[44px] md:!h-[44px] !text-white [&::after]:!text-[18px] md:[&::after]:!text-[25px]">
+        </div>
+        <div
+          class="swiper-button-prev !w-[30px] !h-[30px] md:!w-[44px] md:!h-[44px] !text-white [&::after]:!text-[18px] md:[&::after]:!text-[25px]">
+        </div>
+      </div>
+    </section>
